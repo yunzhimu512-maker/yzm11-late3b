@@ -1,13 +1,11 @@
-# yzm11-late3
+# yzm11-late3b
 
-One-line late-excuse entry for the make.fun bounty "The Funniest One-Line Late Excuse."
+The Funniest One-Line Late Excuse — make.fun bounty entry.
 
-`main.py` writes the entry text to `/output/entry.txt` (falling back to `./entry.txt`), as the kit's program/v1 gate requires.
+[![make.fun · u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
+[![rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/yunzhimu512-maker/yzm11-late3b/rank.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/leaderboard)
+[![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/yunzhimu512-maker/yzm11-late3b/reward.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 
-## Badges
+Entry: https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb
 
-![make.fun](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb.svg)
-![rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/yunzhimu512-maker/yzm11-late3/rank.svg)
-![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/yunzhimu512-maker/yzm11-late3/reward.svg)
-
-Bounty: https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb
+Run `py main.py` to write the entry line to /output/entry.txt (or ./entry.txt).
